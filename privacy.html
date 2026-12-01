@@ -414,6 +414,18 @@ every dish as an illustration drawn on the device, downloads no other images fro
 server, and contains no analytics.</p>
 
 
+<h2>Anonymous swipe counts</h2>
+<p>From the app update released in December 2026, once a day Khao sends Khao's own server the
+codes of the dishes you swiped yes or no on since the last send — for example
+<code>{"yes": ["CLD-V-156"], "no": ["IND-V-3-3-041"]}</code> — and <strong>nothing else</strong>:
+no account, no device identifier, no settings, no diet or allergies, no household, no time of
+day. The server adds them to per-dish daily totals and does not store your IP address. Khao
+uses the totals only to choose which new dishes to add to the shared recipe list, so the list
+grows toward what people like. You can turn this off at any time: on iPhone and iPad under
+<strong>Privacy &amp; your data → Send anonymous swipe counts</strong>, on Android under
+<strong>You → Send anonymous swipe counts</strong>. Turning it off also deletes any counts
+waiting on the phone. Test devices and simulators never send.</p>
+
 <h2>The one thing Khao downloads</h2>
 <p>So that new dishes can be added without waiting for an app update, Khao checks once per
 launch whether a newer dish list is available. It fetches a single public file over HTTPS:
@@ -479,6 +491,7 @@ of India, and the courts at Gurugram, Haryana have jurisdiction over any dispute
 from it.</p>
 
 <h2>Changes</h2>
+<p><strong>1 December 2026:</strong> added "Anonymous swipe counts" (daily dish codes swiped yes or no, with an off switch).</p>
 <p>If this policy changes, the "Last updated" date above will change. Material changes
 will be noted in the app.</p>
 
